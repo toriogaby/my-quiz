@@ -16,8 +16,18 @@ test("returns December for 12", () => {
 
 test("returns all 12 months in order", () => {
   const expected = [
-    "January", "February", "March", "April", "May", "June",
-    "July", "August", "September", "October", "November", "December",
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December",
   ];
   expected.forEach((name, i) => {
     assert.equal(getMonthName(i + 1), name);

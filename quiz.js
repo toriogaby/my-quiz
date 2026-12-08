@@ -14,7 +14,11 @@ const getMonthName = (monthNumber) => {
     "December",
   ];
 
-  if (!Number.isInteger(monthNumber) || monthNumber < 1 || monthNumber > 12) {
+  if (
+    !Number.isInteger(monthNumber) ||
+    monthNumber < 1 ||
+    monthNumber > 12
+  ) {
     return "Invalid Month";
   }
 
