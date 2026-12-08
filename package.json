@@ -1,6 +1,8 @@
 {
   "name": "quiz-task",
   "version": "1.0.0",
+  "description": "JavaScript quiz implementation for getMonthName",
+  "private": true,
   "scripts": {
     "test": "node --test test.js"
   }
